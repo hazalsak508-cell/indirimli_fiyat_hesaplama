@@ -1,0 +1,40 @@
+C:\Users\x\Desktop\nesne\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.exe.config
+C:\Users\x\Desktop\nesne\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.exe
+C:\Users\x\Desktop\nesne\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.pdb
+C:\Users\x\Desktop\nesne\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.AssemblyReference.cache
+C:\Users\x\Desktop\nesne\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13_uyg3_06._05._26_e.Form1.resources
+C:\Users\x\Desktop\nesne\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13_uyg3_06._05._26_e.Properties.Resources.resources
+C:\Users\x\Desktop\nesne\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.GenerateResource.cache
+C:\Users\x\Desktop\nesne\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.CoreCompileInputs.cache
+C:\Users\x\Desktop\nesne\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.exe
+C:\Users\x\Desktop\nesne\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.pdb
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.exe.config
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.exe
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.pdb
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.AssemblyReference.cache
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13_uyg3_06._05._26_e.Form1.resources
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13_uyg3_06._05._26_e.Properties.Resources.resources
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.GenerateResource.cache
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.CoreCompileInputs.cache
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.exe
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.pdb
+C:\Users\Hazal\OneDrive\Desktop\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.exe.config
+C:\Users\Hazal\OneDrive\Desktop\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.exe
+C:\Users\Hazal\OneDrive\Desktop\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.pdb
+C:\Users\Hazal\OneDrive\Desktop\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.AssemblyReference.cache
+C:\Users\Hazal\OneDrive\Desktop\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13_uyg3_06._05._26_e.Form1.resources
+C:\Users\Hazal\OneDrive\Desktop\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13_uyg3_06._05._26_e.Properties.Resources.resources
+C:\Users\Hazal\OneDrive\Desktop\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.GenerateResource.cache
+C:\Users\Hazal\OneDrive\Desktop\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.CoreCompileInputs.cache
+C:\Users\Hazal\OneDrive\Desktop\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.exe
+C:\Users\Hazal\OneDrive\Desktop\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.pdb
+C:\Users\Hazal\OneDrive\Desktop\1.sınıf 2.dönem\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.exe.config
+C:\Users\Hazal\OneDrive\Desktop\1.sınıf 2.dönem\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.exe
+C:\Users\Hazal\OneDrive\Desktop\1.sınıf 2.dönem\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\bin\Debug\hafta13-uyg3-06.05.26-e.pdb
+C:\Users\Hazal\OneDrive\Desktop\1.sınıf 2.dönem\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.AssemblyReference.cache
+C:\Users\Hazal\OneDrive\Desktop\1.sınıf 2.dönem\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13_uyg3_06._05._26_e.Form1.resources
+C:\Users\Hazal\OneDrive\Desktop\1.sınıf 2.dönem\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13_uyg3_06._05._26_e.Properties.Resources.resources
+C:\Users\Hazal\OneDrive\Desktop\1.sınıf 2.dönem\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.GenerateResource.cache
+C:\Users\Hazal\OneDrive\Desktop\1.sınıf 2.dönem\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.csproj.CoreCompileInputs.cache
+C:\Users\Hazal\OneDrive\Desktop\1.sınıf 2.dönem\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.exe
+C:\Users\Hazal\OneDrive\Desktop\1.sınıf 2.dönem\hafta13-uyg3-06.05.26-e\hafta13-uyg3-06.05.26-e\obj\Debug\hafta13-uyg3-06.05.26-e.pdb
